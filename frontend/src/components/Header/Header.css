@@ -1,0 +1,26 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 5%;
+}
+.headerBtnContainer{
+    display: flex;
+    align-items: center;
+}
+.headerBtn{
+    background-color: transparent;
+    border:none;
+    font-weight: bold;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap:9px;
+}
+.headerBtn:hover{
+    cursor:pointer;
+}
+.companyTitle{
+    color:rgb(49, 100, 181);
+    font-size: 29px;
+}

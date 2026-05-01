@@ -1,0 +1,64 @@
+.courseDetailsContainer{
+    background:linear-gradient(to bottom,#c4ddf8,#f7f5f5);
+    width:60%;
+    margin-inline: auto;
+    padding:5%;
+    border-radius: 1.2rem;
+}
+.couDetailsSubContainer{
+    display: flex;
+    align-items: center;
+    
+}
+.courseDetailsImg{
+    width:400px;
+    height: 250px;
+    border-radius: 1.2rem;
+}
+.courseDetailsDescCon{
+    margin-left: 5%;
+}
+.courseDetailsName{
+    font-size:32px;
+    /* color: #fff; */
+    color:rgb(25, 99, 219);
+}
+
+.courseDetailsDuration,.courseDetailsPrice{
+    color:#7e7d7d;
+    font-weight: 500;
+    font-size: 18px;
+}
+.courseDetailsPrice span{
+    margin-inline: .3rem;
+  text-decoration: line-through;
+}
+.courseDetailsOPrice{
+    font-weight: 600;
+    font-size: 18px;
+    /* color: #edecec; */
+}
+.starItem{
+    margin-right: .3rem;
+    font-size: 19px;
+    color:rgb(25, 99, 219);
+}
+.courseDetailsTopics {
+    margin:0;
+    padding:0;
+    display: flex;
+    width:100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.tobeCoveredHeading{
+    /* color:antiquewhite; */
+}
+.courseDetailsTopics li{
+    width:25%;
+    margin-inline: 1rem;
+    list-style: none;
+    font-size: 17px;
+    margin-top: 7px;
+    color:#383838;
+}
